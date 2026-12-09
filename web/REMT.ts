@@ -12,7 +12,6 @@ const W = 55.49, C = W / 2;
 const PANEL: Panel = {
   w: W, top: 196, bottom: 20,
   items: [
-    { kind: 'text', at: [C, 178], s: 'PLATE', size: 3.4 },
     { kind: 'led', label: 'LONG', at: [C, 160], colour: 'amber', meter: 'long', size: 5 },
     { kind: 'push', key: 'length', label: 'LONG (4.5 s)', at: [C, 147], d: 13, colour: 'white', value: 1 },
     { kind: 'text', at: [C, 135], s: 'LONG', size: 3 },
@@ -25,4 +24,4 @@ const PANEL: Panel = {
   ],
 };
 
-export const REMT: InsertFace = { id: 'REMT', label: 'Plate Reverb Remote', groups: [], panel: PANEL };
+export const REMT: InsertFace = { id: 'REMT', label: 'PLATE', groups: [], panel: PANEL };

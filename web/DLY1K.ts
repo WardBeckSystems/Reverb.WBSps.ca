@@ -14,7 +14,7 @@ const W = 55.49, C = W / 2;
 const PANEL: Panel = {
   w: W, top: 196, bottom: 20,
   items: [
-    { kind: 'html', key: 'digits', at: [C, 160], w: 50 },
+    { kind: 'html', key: 'digits', at: [C, 160], w: 52 },
     { kind: 'text', at: [C, 140], s: 'ms', size: 3 },
     { kind: 'knob', key: 'ms', label: 'TIME', at: [C, 112], d: 18, min: 1, max: 1000, step: 1, log: true, unit: 'ms', ticks: 7, scale: [[1, '1'], [10, '10'], [100, '100'], [1000, '1k']] },
     { kind: 'html', key: 'tap', at: [C, 74], w: 24 },
@@ -29,7 +29,7 @@ const step = (id: string, by: number, sign: string) =>
 
 export function dly1k(id: string): InsertFace {
   return {
-    id, label: 'Delay', groups: [], panel: PANEL,
+    id, label: 'DELAY', groups: [], panel: PANEL,
     html: (s: Record<string, Setting>) => {
       const ms = String(Math.round(+(s.ms ?? 100))).padStart(4, '0');
       return {

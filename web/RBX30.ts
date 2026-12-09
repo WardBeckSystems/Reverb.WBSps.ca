@@ -29,4 +29,4 @@ const PANEL: Panel = {
   ],
 };
 
-export const RBX30: InsertFace = { id: 'RBX30', label: 'Stereo Spring Reverb Remote', groups: [], panel: PANEL };
+export const RBX30: InsertFace = { id: 'RBX30', label: 'SPRING', groups: [], panel: PANEL };
