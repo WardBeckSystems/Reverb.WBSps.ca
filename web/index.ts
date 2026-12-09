@@ -10,6 +10,7 @@ import { RBX30 } from './RBX30';
 import { REMT } from './REMT';
 import { dly1k } from './DLY1K';
 import { RMA404 } from './RMA404';
+import { SONIC } from '../../DIST.WBSps.ca/web/SONIC';
 
 const at = (id: string, n: number) => (n === 1 ? id : `${id}.${n}`);
 export const REVERB_FACES: InsertFace[] = [
@@ -17,6 +18,8 @@ export const REVERB_FACES: InsertFace[] = [
   ...[1, 2, 3].map((n) => ({ ...REMT, id: at('REMT', n) })),
   dly1k('DLY-1K'), dly1k('DLY-1K.2'),
   { ...RMA404 }, { ...RMA404, id: 'RMA-404.2' },
+  // SONIC, the distortion (DIST.WBSps.ca; user, 2026-12-09)
+  { ...SONIC }, { ...SONIC, id: 'SONIC.2' },
 ];
 
 export class ReverbView {
