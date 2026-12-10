@@ -19,4 +19,4 @@ The DSP is in Ward-Beck-Plugin-Core `inserts/src/reverb.rs` and `delay.rs`: the 
 
 Test procedure and link check: [TEST.md](TEST.md).
 
-© 2016 Tony Kuzub. Ward-Beck Systems is a trademark. Usage and permissions: 1@like.audio
+© 2016 Tony Kuzub. Ward-Beck Systems is a trademark. Licensed under the Apache License 2.0; maintainer: 1@like.audio
