@@ -25,7 +25,7 @@ export const REVERB_FACES: InsertFace[] = [
 export class ReverbView {
   constructor(private el: HTMLElement) {}
   build(): this {
-    new InsertRack(this.el, REVERB_FACES).build();
+    new InsertRack(this.el, REVERB_FACES, 'FX').build();
     return this;
   }
 }
