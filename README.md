@@ -17,4 +17,6 @@ The DSP is in Ward-Beck-Plugin-Core `inserts/src/reverb.rs` and `delay.rs`: the 
 |---|---|
 | `web/` | the faces (`RBX30.ts`, `REMT.ts`, `DLY1K.ts`, `RMA404.ts`), the rack (`index.ts`), `reverb.css`; mounted in the XTM as `Reverb.WBSps.ca/` |
 
+Test procedure and link check: [TEST.md](TEST.md).
+
 © 2016 Tony Kuzub. Ward-Beck Systems is a trademark. Usage and permissions: 1@like.audio
