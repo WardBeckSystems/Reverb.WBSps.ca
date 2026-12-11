@@ -21,7 +21,7 @@ const PANEL: Panel = {
     { kind: 'html', key: 'dist', at: [C, 140], w: 52 },
     // the two outer rings (m, ft) at the ms ring's marks, drawn round the knob
     { kind: 'html', key: 'rings', at: [C, 112], w: 50 },
-    { kind: 'knob', key: 'ms', label: 'TIME', at: [C, 112], d: 18, min: 1, max: 1000, step: 1, log: true, unit: 'ms', ticks: 7, scale: [[1, '1'], [10, '10'], [100, '100'], [1000, '1k']] },
+    { kind: 'knob', key: 'ms', label: 'TIME', at: [C, 112], d: 18, barrel: true, min: 1, max: 1000, step: 1, log: true, unit: 'ms', ticks: 7, scale: [[1, '1'], [10, '10'], [100, '100'], [1000, '1k']] },
     { kind: 'html', key: 'tap', at: [C, 74], w: 24 },
     // a piece of masking tape; IN beside its key, a little lower (user, 2026-12-10)
     { kind: 'html', key: 'tape', at: [C, 54], w: 44 },

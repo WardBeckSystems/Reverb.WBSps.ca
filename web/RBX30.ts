@@ -13,12 +13,13 @@ const SEC: [number, string][] = [[2, '2'], [2.5, '2,5'], [3, '3'], [3.5, '3,5'],
 // caps: LEFT red, RIGHT green (user, 2026-12-10). Over each knob its side's return on a square mini meter, a piece
 // of masking tape over that (user, 2026-12-10: "2 square mini meters for each reverb return … decay time can go away")
 // the meters twice the size, the tape on the top of the meter's bezel (user, 2026-12-11: "2X meter size tap on top of
-// mter bezel"): as big as the panel lets two of them be
+// mter bezel"): as big as the panel lets two of them be; the tape below the needle, above the knob, on the meter
+// (user, 2026-12-11: "below the needle above the knob on top of the meter"): on the bezel's dark foot
 const VU = 42;
 const decay = (key: string, label: string, y: number, side: string, cap: Cap, meter: string): PanelItem[] => [
   { kind: 'vu', at: [C, y + 40], w: VU, h: VU, meter, square: true },
-  { kind: 'html', key: `tape_${side.toLowerCase()}`, at: [C, y + 40 + VU / 2 - 2], w: 40 },
-  { kind: 'knob', key, label: `DECAY ${label}`, at: [C, y], d: 20, min: 2, max: 4.5, step: 0.1, unit: 's', ticks: 6, scale: SEC, cap },
+  { kind: 'html', key: `tape_${side.toLowerCase()}`, at: [C, y + 40 - VU / 2 + 4], w: 40 },
+  { kind: 'knob', key, label: `DECAY ${label}`, at: [C, y], d: 20, barrel: true, min: 2, max: 4.5, step: 0.1, unit: 's', ticks: 6, scale: SEC, cap },
   { kind: 'text', at: [C - 20, y - 15], s: 'sec', size: 2.6 },
   { kind: 'text', at: [C + 20, y - 15], s: side, size: 3.4 },
 ];
