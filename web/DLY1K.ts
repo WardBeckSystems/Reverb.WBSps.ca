@@ -18,8 +18,10 @@ const PANEL: Panel = {
     { kind: 'text', at: [C, 140], s: 'ms', size: 3 },
     { kind: 'knob', key: 'ms', label: 'TIME', at: [C, 112], d: 18, min: 1, max: 1000, step: 1, log: true, unit: 'ms', ticks: 7, scale: [[1, '1'], [10, '10'], [100, '100'], [1000, '1k']] },
     { kind: 'html', key: 'tap', at: [C, 74], w: 24 },
-    { kind: 'push', key: 'insert', label: 'IN (lit: delayed)', at: [C, 38], d: 9, colour: 'red' },
-    { kind: 'text', at: [C, 28], s: 'IN', size: 2.4 },
+    // a piece of masking tape; IN beside its key, a little lower (user, 2026-12-10)
+    { kind: 'html', key: 'tape', at: [C, 54], w: 44 },
+    { kind: 'push', key: 'insert', label: 'IN (lit: delayed)', at: [C, 34], d: 9, colour: 'red' },
+    { kind: 'text', at: [C + 9, 30], s: 'IN', size: 2.4 },
   ],
 };
 

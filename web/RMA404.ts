@@ -27,8 +27,10 @@ const PANEL: Panel = {
     ...row('crosstalk', 'CROSSTALK', 64, 'each channel −30 dB of its neighbours, rising with frequency'),
     { kind: 'push', key: 'hz60', label: '60 Hz mains (out: 50 Hz)', at: [17, 42], d: 7, colour: 'black' },
     { kind: 'text', at: [17, 35], s: '60', size: 2.4 },
+    // IN beside its key, a little lower (user, 2026-12-10); a piece of masking tape at the foot
+    { kind: 'html', key: 'tape', at: [W / 2, 25], w: 44 },
     { kind: 'push', key: 'insert', label: 'IN', at: [40, 42], d: 9, colour: 'red' },
-    { kind: 'text', at: [40, 33], s: 'IN', size: 2.4 },
+    { kind: 'text', at: [49, 38], s: 'IN', size: 2.4 },
   ],
 };
 
