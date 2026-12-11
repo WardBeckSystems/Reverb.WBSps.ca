@@ -2,7 +2,7 @@
 /**
  * The REVERB rack (PROCESSORS; user, 2026-12-09: "a new rack of Processors"): reverbs and delays as inserts on the
  * router's inputs, their DSP in Ward-Beck-Plugin-Core/inserts (reverb.rs, delay.rs; the browser's WebAssembly and
- * the TAP's racks alike). One rack of ten: three RBX30 stereo springs, three REMT plates, two DLY-1K delays, two RMA-404 defective modules.
+ * the TAP's racks alike). One rack of ten: two RBX30 stereo springs, two REMT plates, two DLY-1K delays, two RMA-404 defective modules, two SONIC distortions.
  */
 
 import { InsertRack, type InsertFace } from '../../src/modules/insert-rack';
@@ -14,8 +14,8 @@ import { SONIC } from '../../DIST.WBSps.ca/web/SONIC';
 
 const at = (id: string, n: number) => (n === 1 ? id : `${id}.${n}`);
 export const REVERB_FACES: InsertFace[] = [
-  ...[1, 2, 3].map((n) => ({ ...RBX30, id: at('RBX30', n) })),
-  ...[1, 2, 3].map((n) => ({ ...REMT, id: at('REMT', n) })),
+  ...[1, 2].map((n) => ({ ...RBX30, id: at('RBX30', n) })),
+  ...[1, 2].map((n) => ({ ...REMT, id: at('REMT', n) })),
   dly1k('DLY-1K'), dly1k('DLY-1K.2'),
   { ...RMA404 }, { ...RMA404, id: 'RMA-404.2' },
   // SONIC, the distortion (DIST.WBSps.ca; user, 2026-12-09)
