@@ -13,3 +13,9 @@
 .dly-tap:active { transform: translateY(2px); box-shadow: 0 0 0 #6d6a60, 0 1px 2px rgba(0,0,0,0.5); }
 /* the modules' masking tapes (the XTM's masking-tape.css the tape itself) */
 .fx-tape { display: flex; align-items: center; justify-content: center; height: calc(var(--u, 4px) * 6); font-size: calc(var(--u, 4px) * 2.6); line-height: 1; }
+/* DLY-1K: the delay as a distance under the digits, the m and ft rings round the TIME knob (DLY1K.ts) */
+.dly-dist { font: 700 calc(var(--u) * 3) / 1.2 'Helvetica Neue', Helvetica, Arial, sans-serif; color: var(--wbs-ink, #e8ecf2); text-align: center; white-space: nowrap; }
+.dly-rings { width: 100%; height: auto; display: block; overflow: visible; pointer-events: none; }
+.dly-rings text { font: 700 2.4px 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: var(--wbs-ink, #e8ecf2); }
+.dly-rings .dly-ring-u { font-size: 2px; opacity: 0.85; }
+.dly-ring-line { fill: none; stroke: var(--wbs-ink, #e8ecf2); stroke-width: 0.15; stroke-dasharray: 0.6 0.9; opacity: 0.45; }
